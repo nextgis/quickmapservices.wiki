@@ -48,7 +48,9 @@ zmax = 19
 
 6. Copy results to your live QGIS install for testing:
 
-cp mapquest_osm ~/.qgis2/python/plugins/quick_map_services/
+```bash
+cp -R mapquest_osm ~/.qgis2/python/plugins/quick_map_services/data_sources
+```
 
 7. If all is fine - commit new datasource for review!
 
