@@ -4,20 +4,26 @@ In this document, we will show step-by-step example on how to add a data_source
 
 2. Clone it with:
 
+```bash
 git clone https://github.com/nextgis/quickmapservices.git
+```
 
 3. Go to folder where all the data_sources are stored
 
-cd src/data_sources
+```bash
+cd quickmapservices/src/data_sources
+```
 
 4. Make copy of one of the existing data_sources, for example osm_mapnik
 
+```bash
 cp -R osm_mapnik mapquest_osm
 cd ../mapquest_osm
+```
 
 5. Edit metadata.ini to add all necessary details, you can skip some of those:
 
-```
+```ini
 [general]
 id = mapquest_osm
 type = TMS
