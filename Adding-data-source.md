@@ -1,20 +1,20 @@
-In this document, we will show step-by-step example on how to add a data_source
+In this document, we will show step-by-step example on how to add a new service (data_source).
 
-Fork QuickMapServices repo
+Fork QuickMapServices repo.
 
 Clone it with:
 
 ```bash
-git clone https://github.com/nextgis/quickmapservices.git
+git clone https://github.com/yourgithubname/quickmapservices_contrib.git
 ```
 
 Go to folder where all the data_sources are stored
 
 ```bash
-cd quickmapservices/src/data_sources
+cd quickmapservices_contrib/data_sources
 ```
 
-Make copy of one of the existing data_sources, for example osm_mapnik
+Make copy of one of the existing data_sources, for example osm_mapnik (let's say we creating a new one - mapquest_osm).
 
 ```bash
 cp -R osm_mapnik mapquest_osm
