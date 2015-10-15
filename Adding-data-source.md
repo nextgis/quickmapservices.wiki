@@ -14,14 +14,14 @@ Go to folder where all the data_sources are stored
 cd quickmapservices_contrib/data_sources
 ```
 
-Make copy of one of the existing data_sources, for example osm_mapnik (let's say we creating a new one - mapquest_osm).
+Make copy of one of the existing data_sources, for example osm_tracks (let's say we creating a new one - mapquest_osm).
 
 ```bash
-cp -R osm_mapnik mapquest_osm
-cd ../mapquest_osm
+cp -R osm_tracks mapquest_osm
+cd mapquest_osm
 ```
 
-Edit metadata.ini to add all necessary details, you can skip some of those:
+Edit metadata.ini to add all necessary details, you can skip some of those if you're not sure, but try to add as many as you can:
 
 ```ini
 [general]
@@ -46,10 +46,10 @@ url = http://otile1.mqcdn.com/tiles/1.0.0/map/${z}/${x}/${y}.jpg
 zmax = 19
 ```
 
-Copy results to your live QGIS install for testing:
+Copy results to your live QGIS installation for testing:
 
 ```bash
-cp -R mapquest_osm ~/.qgis2/python/plugins/quick_map_services/data_sources
+cp -R mapquest_osm ~/.qgis2/QuickMapServices/Contribute/data_sources
 ```
 
 If all works fine - commit new datasource and make pull-request against our repo for review!
