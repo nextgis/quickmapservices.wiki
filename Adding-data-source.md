@@ -1,6 +1,6 @@
-In this document, we will show step-by-step example on how to add a new service (data_source).
+In this document, we will show step-by-step example on how to add a new service (data_source). If you want to add it just for yourself, skip git commands.
 
-Fork QuickMapServices repo.
+Fork [quickmapservices_contrib](https://github.com/nextgis/quickmapservices_contrib) repo.
 
 Clone it with:
 
