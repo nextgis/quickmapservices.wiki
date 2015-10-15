@@ -54,4 +54,4 @@ cp -R mapquest_osm ~/.qgis2/QuickMapServices/Contribute/data_sources
 
 If all works fine - commit new datasource and make pull-request against our repo for review!
 
-If everything is correct, we will add it to the next plugin build.
+If everything is correct, we will add it to the next build of contributed pack.
