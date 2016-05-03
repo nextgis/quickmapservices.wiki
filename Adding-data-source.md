@@ -1,5 +1,8 @@
-In this document, we will show step-by-step example on how to add a new service (data_source). If you want to add it just for yourself, skip git commands.
+In this document, we will show step-by-step example on how to add a new service (data_source). If you want to add it just for yourself, skip git commands. 
 
+If you'd like to use more user-friendly (read GUI) approach, use tools for services creation provided by the plugin and than send the service description to us by email (info@nextgis.com).
+
+## Create and contribute with Github
 Fork [quickmapservices_contrib](https://github.com/nextgis/quickmapservices_contrib) repo.
 
 Clone it with:
@@ -52,6 +55,6 @@ Copy results to your live QGIS installation for testing:
 cp -R mapquest_osm ~/.qgis2/QuickMapServices/Contribute/data_sources
 ```
 
-If all works fine - commit new datasource and make pull-request against our repo for review!
+If it works fine - commit new data source and make pull-request against our repo for review!
 
 If everything is correct, we will add it to the next build of contributed pack.
