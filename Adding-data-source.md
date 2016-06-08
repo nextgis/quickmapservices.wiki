@@ -58,3 +58,7 @@ cp -R mapquest_osm ~/.qgis2/QuickMapServices/Contribute/data_sources
 If it works fine - commit new data source and make pull-request against our repo for review!
 
 If everything is correct, we will add it to the next build of contributed pack.
+
+##Notes
+
+* If adding WMS, using ids for layer doesn't always work, use layer names instead (Get them in QGIS)
