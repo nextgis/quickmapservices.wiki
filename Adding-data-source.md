@@ -3,28 +3,28 @@ In this document, we will show step-by-step example on how to add a new service 
 If you'd like to use more user-friendly (read GUI) approach, use tools for services creation provided by the plugin and than send the service description to us by email (info@nextgis.com).
 
 ## Create and contribute with Github
-1. Fork [quickmapservices_contrib](https://github.com/nextgis/quickmapservices_contrib) repo.
+*. Fork [quickmapservices_contrib](https://github.com/nextgis/quickmapservices_contrib) repo.
 
-2. Clone it with:
+*. Clone it with:
 
 ```bash
 git clone https://github.com/yourgithubname/quickmapservices_contrib.git
 ```
 
-3. Go to folder where all the data_sources are stored
+*. Go to folder where all the data_sources are stored
 
 ```bash
 cd quickmapservices_contrib/data_sources
 ```
 
-4. Make copy of one of the existing data_sources, for example osm_tracks (let's say we creating a new one - mapquest_osm).
+*. Make copy of one of the existing data_sources, for example osm_tracks (let's say we creating a new one - mapquest_osm).
 
 ```bash
 cp -R osm_tracks mapquest_osm
 cd mapquest_osm
 ```
 
-5. Edit metadata.ini to add all necessary details, you can skip some of those if you're not sure, but try to add as many as you can:
+*. Edit metadata.ini to add all necessary details, you can skip some of those if you're not sure, but try to add as many as you can:
 
 ```ini
 [general]
@@ -49,15 +49,15 @@ url = http://otile1.mqcdn.com/tiles/1.0.0/map/${z}/${x}/${y}.jpg
 zmax = 19
 ```
 
-6. Copy results to your live QGIS installation for testing:
+*. Copy results to your live QGIS installation for testing:
 
 ```bash
 cp -R mapquest_osm ~/.qgis2/QuickMapServices/Contribute/data_sources
 ```
 
-7. If it works fine - commit new data source and make pull-request against our repo for review!
+*. If it works fine - commit new data source and make pull-request against our repo for review!
 
-8. If everything is correct, we will add it to the next build of contributed pack.
+*. If everything is correct, we will add it to the next build of contributed pack.
 
 ##Notes
 
